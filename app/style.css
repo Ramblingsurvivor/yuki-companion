@@ -1,0 +1,176 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.5 system-ui, sans-serif;
+  --pearl: #fff7e9;
+  --gold: #ffdda9;
+  --ink: #222e51;
+  --rose: #9b483b;
+  --line: #e5dace;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  min-height: 100svh;
+  color: var(--pearl);
+  background:
+    radial-gradient(ellipse at 32% 38%, #394c79, transparent 52%),
+    linear-gradient(165deg, #10142b 10%, #242d51 64%, #6c526c);
+  isolation: isolate;
+}
+body::before, body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+body::before {
+  background:
+    radial-gradient(circle at 75% 20%, #ffdeadc9 .8px, transparent 1.6px) 0 0 / 211px 251px,
+    radial-gradient(circle at 40% 56%, #fcf5ff85 .7px, transparent 1.4px) 0 0 / 119px 163px,
+    radial-gradient(circle at 10% 70%, #fcf5ff4d 1px, transparent 1.8px) 0 0 / 187px 127px;
+}
+body::after {
+  inset: auto 0 0;
+  height: 25vh;
+  background:
+    radial-gradient(ellipse 70% 73% at 90% 132%, #141933 99%, transparent),
+    radial-gradient(ellipse 65% 92% at 25% 148%, #1a203e 99%, transparent),
+    radial-gradient(ellipse 55% 80% at 68% 113%, #212848 99%, transparent),
+    radial-gradient(ellipse 65% 92% at -5% 126%, #1a203e96 99%, transparent);
+}
+header, nav, .brand, .line, #offline, #chat, .stage-tools, .props button, #play {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header, .line { justify-content: space-between }
+header, main { width: min(1140px, 92%); margin: auto }
+header { height: 92px }
+.brand { font: 36px 'P052', Georgia, serif; letter-spacing: -.035em }
+.brand svg { width: 44px; stroke: var(--gold); stroke-width: 2; stroke-linejoin: round; fill: none }
+.brand small { color: var(--gold); font-size: 20px }
+button, select, textarea, input { color: inherit; font: inherit }
+button {
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  cursor: pointer;
+  padding: 10px 14px;
+  font-size: .91rem;
+  font-weight: 550;
+  line-height: 1.4;
+}
+button:hover { background: #ffffff14 }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid #7298e5;
+  outline-offset: 3px;
+}
+button:disabled { opacity: .6; cursor: wait }
+#settings, #pause { border-color: #ffe4ba66; color: var(--gold); border-radius: 99px }
+main {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(420px, 43%);
+  align-items: center;
+  gap: 4%;
+  min-height: calc(100svh - 92px);
+  padding-bottom: clamp(30px, 6vh, 90px);
+}
+.sky {
+  position: relative;
+  height: min(80svh, 830px, 55vw);
+  min-height: 480px;
+  display: grid;
+  place-items: center;
+}
+.halo, #actor { position: absolute; height: 100%; max-width: 100%; pointer-events: none }
+.halo { width: 100%; overflow: visible }
+#actor { aspect-ratio: 4/5 }
+#actor img, #actor video { position: absolute; width: 100%; height: 100%; object-fit: contain }
+#actor:not([data-state="still"]) img { visibility: hidden }
+#pat { position: absolute; inset: 23% 34% 59%; pointer-events: auto; border-radius: 50%; padding: 0 }
+#pat:hover { background: transparent }
+.stage-tools { position: absolute; top: 96%; font-size: .88rem; color: #f0e6fa }
+#pause { padding: 4px 12px; font-size: .8rem }
+article, dialog {
+  color-scheme: light;
+  color: var(--ink);
+  background: linear-gradient(145deg, #fffdf6, #f9eee4);
+  border-radius: 30px;
+  padding: clamp(22px, 3vw, 38px);
+  box-shadow: 0 22px 74px #090d2640, 0 0 0 1px #fff6 inset;
+}
+article { min-width: 0 }
+article button:hover, dialog button:hover { background: #eddac8 }
+#mode {
+  text-transform: uppercase;
+  color: var(--rose);
+  font-size: .73rem;
+  letter-spacing: .11em;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+#mode::before { content: "✦"; margin-right: .5em; font-size: 1rem }
+#stop, #side { padding: 5px 8px; font-size: .81rem; white-space: nowrap; color: #505975 }
+h1 { font: 500 clamp(2rem, 3.1vw, 2.85rem)/1.14 'P052', Georgia, serif; letter-spacing: -.035em; margin: 18px 0 10px }
+h2 { font: 500 1.65rem/1.3 'P052', Georgia, serif; margin: 0 }
+#story { min-height: 6.35rem; max-height: 25svh; overflow: auto; overflow-wrap: anywhere }
+#question { font-size: .88rem; color: var(--rose); margin-top: 3px }
+#answer { margin: 6px 0 12px; font-size: 1.04rem; white-space: pre-line }
+#offline, #chat { gap: 8px; margin-top: 8px }
+.primary { background: var(--ink); color: white; padding: 13px 18px }
+.primary:hover { background: #384d82 }
+#play { flex: 1; justify-content: center }
+#play svg { width: 16px; color: var(--gold) }
+#connect { border-color: var(--line) }
+#message { flex: 1; min-width: 0 }
+.divider { margin: 25px 0 14px; padding-top: 20px; border-top: 1px solid var(--line) }
+.props, .emotes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px }
+.props button { justify-content: center; flex-flow: column; gap: 4px; background: #fffaf3; border-color: var(--line); padding: 10px 2px }
+.props svg { width: 29px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round }
+.props button:hover { border-color: #ae7558 }
+.props button[aria-pressed="true"] { background: var(--ink); color: var(--gold); border-color: transparent }
+.emotes { margin-top: 12px }
+.emotes button { font-size: .85rem; background: #eee5df; padding: 9px 1px }
+.emotes button:hover, .emotes button.active { color: white; background: #71516b }
+#notice { margin: 13px 0 0; font-size: .84rem; color: var(--rose) }
+#notice:empty { display: none }
+dialog { width: min(540px, 94%); max-height: 90svh; border: none }
+dialog::backdrop { background: #0c102ccc }
+dialog p { font-size: .9rem; white-space: pre-line; overflow-wrap: anywhere }
+label { display: block; margin: 12px 0 6px; font-weight: 550; font-size: .9rem }
+select, textarea, #message { padding: 11px; background: white; border: 1px solid #baa899; border-radius: 10px; width: 100% }
+textarea { font-size: .93rem; resize: vertical }
+#voice { margin: 0 8px 0 0 }
+html[lang=zh-CN] h1 { font-size: 2.1rem; letter-spacing: .04em }
+html[lang=zh-CN] h2 { font-size: 1.4rem }
+@media(max-width: 860px) {
+  header { height: 68px }
+  main { display: block; max-width: 520px }
+  .sky { height: min(55svh, 105vw); min-height: 300px; margin-bottom: 36px }
+  article { border-radius: 22px; padding: 22px }
+  .brand { font-size: 29px; gap: 5px }
+  .brand svg { width: 33px }
+  .brand small { display: none }
+  nav { gap: 2px }
+  nav button, #connect, #play { font-size: .83rem; padding: 10px }
+  h1 { margin: 12px 0 6px }
+  #story { min-height: 0 }
+  #answer { font-size: .97rem }
+  .props, .emotes { gap: 5px }
+  .emotes button { font-size: .76rem }
+}
+@media(max-width: 370px) {
+  article { padding: 14px }
+  #offline { flex-wrap: wrap }
+  #play { flex-basis: 100% }
+  #connect { width: 100% }
+}
+body.overlay, body.overlay::before, body.overlay::after { background: transparent }
+.overlay header, .overlay article, .overlay .stage-tools, .overlay .halo { display: none }
+.overlay main, .overlay .sky { width: 100%; max-width: none; height: 100svh; min-height: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr }
+#setup pre { background: #efe7df; padding: 12px; border-radius: 10px; overflow: auto; user-select: all }
+#load { width: 100%; font-size: .86rem }
+#file-error { color: var(--rose) }
+#file-error:empty { display: none }

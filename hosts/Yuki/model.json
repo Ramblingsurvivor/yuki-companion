@@ -1,0 +1,13 @@
+{
+  "model_type": "pngtuber",
+  "name": "Yuki",
+  "pngtuber": {
+    "idle_image": "idle.webp",
+    "talking_image": "talking.webp",
+    "drag_image": "drag.webp",
+    "click_image": "click.webp",
+    "happy_image": "happy.webp",
+    "sad_image": "sad.webp",
+    "surprised_image": "surprised.webp"
+  }
+}

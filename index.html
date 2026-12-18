@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Yuki · 雪</title>
+  <link rel="stylesheet" href="app/style.css">
+  <script defer src="app/yuki.js"></script>
+  <script defer src="app/profiles.js"></script>
+  <script defer src="app/stage.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 52 52" aria-hidden="true">
+        <path d="M6 5Q17 8 21 15Q26 13 31 15Q35 8 46 5L43 24L49 31Q39 33 33 40L26 46L19 40Q13 33 3 31L9 24Z"/>
+        <path d="M13 23Q16 28 21 28M39 23Q36 28 31 28M24 35H28M26 19V25M23 22H29"/>
+      </svg>
+      Yuki <small>雪</small>
+    </div>
+    <nav>
+      <button id="language">简体中文</button>
+      <button id="settings" data-zh="角色设定">Personality</button>
+    </nav>
+  </header>
+  <main>
+    <section class="sky" aria-label="Yuki">
+      <svg class="halo" viewBox="0 0 600 720" fill="none" aria-hidden="true">
+        <defs>
+          <path id="star" d="M0 -14 Q1 -1 9 0 Q1 1 0 14 Q-1 1 -9 0 Q-1 -1 0 -14" fill="#ffe1af"/>
+          <path id="petal" fill="#ffcfc4" d="M0 0 Q14 -14 24 -8 L21 -5 L26 -4 Q20 4 0 0"/>
+          <radialGradient id="aura"><stop stop-color="#89aef7" stop-opacity=".52"/><stop offset="1" stop-color="#889ae4" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="300" cy="356" r="328" fill="url(#aura)"/>
+        <g stroke="#f9d6a2" stroke-opacity=".52">
+          <circle cx="300" cy="340" r="222"/><circle cx="300" cy="340" r="230" stroke-dasharray="1 7"/>
+          <path d="M300 96L306 118L300 140L294 118Z" fill="#f9d6a2"/>
+          <ellipse cx="300" cy="649" rx="143" ry="12"/>
+          <ellipse cx="300" cy="650" rx="180" ry="18" opacity=".52"/>
+        </g>
+        <path d="M128 117A29 29 0 1 0 153 155A26 26 0 0 1 128 117" fill="#ffdaa0"/>
+        <use href="#star" x="139" y="132"/>
+        <use href="#star" x="500" y="201"/><use href="#star" x="484" y="218" transform="translate(242 109) scale(.5)"/>
+        <use href="#star" x="72" y="303"/><use href="#star" x="536" y="475"/>
+        <use href="#star" x="113" y="586"/><use href="#star" x="456" y="620"/>
+        <g opacity=".8">
+          <use href="#petal" transform="translate(45 455) rotate(-25) scale(.8)"/>
+          <use href="#petal" transform="translate(135 249) rotate(-20) scale(.55)"/>
+          <use href="#petal" transform="translate(425 130) rotate(23) scale(.8)"/>
+          <use href="#petal" transform="translate(528 330) rotate(45)"/>
+          <use href="#petal" transform="translate(409 665) rotate(15) scale(.68)"/>
+        </g>
+      </svg>
+      <div id="actor" data-state="still">
+        <img src="media/rest.png" alt="Yuki">
+        <button id="pat" aria-label="Headpat"></button>
+      </div>
+      <div class="stage-tools">
+        <span id="hint" data-zh="摸摸她的头，看看耳朵怎么动。">Pat her head and watch her ears.</span>
+        <button id="pause" data-zh="静止">Still</button>
+      </div>
+    </section>
+    <article>
+      <div class="line">
+        <span id="mode">Offline · scripted</span>
+        <button id="stop" data-zh="停止 · Esc">Stop · Esc</button>
+      </div>
+      <h1 data-zh="月下小憩">A moonlit break</h1>
+      <section id="story" aria-live="polite" aria-atomic="true">
+        <div id="question"></div>
+        <p id="answer"></p>
+      </section>
+      <div id="offline">
+        <button id="play" class="primary">
+          <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2L15 9L4 16Z" fill="currentColor"/></svg>
+          <span data-zh="播放小剧场 · 26 秒">Play scene · 26s</span>
+        </button>
+        <button id="connect" data-zh="对话设置">Chat setup</button>
+      </div>
+      <form id="chat" hidden autocomplete="off">
+        <input id="message" aria-label="Message" maxlength="1000" spellcheck="false" required>
+        <button id="send" class="primary" data-zh="发送">Send</button>
+      </form>
+      <div class="line divider">
+        <h2 data-zh="动作">Motion</h2>
+        <button id="side" aria-pressed="false">Lead ear · Left</button>
+      </div>
+      <div class="props">
+        <button data-cue="fan" aria-pressed="false">
+          <svg viewBox="0 0 32 32"><path d="M16 27L2 13Q16 -3 30 13Z M16 27L9 8 M16 27V6 M16 27L23 8 M11 22Q16 18 21 22"/></svg>
+          <span data-zh="纸扇">Fan</span>
+        </button>
+        <button data-cue="orb" aria-pressed="false">
+          <svg viewBox="0 0 32 32"><circle cx="16" cy="17" r="9"/><ellipse cx="16" cy="17" rx="15" ry="4" transform="rotate(-33 16 17)"/><path d="M23 2V8M20 5H26"/></svg>
+          <span data-zh="光球">Orb</span>
+        </button>
+        <button data-cue="jump">
+          <svg viewBox="0 0 32 32"><path d="M16 21V4L9 11M16 4L23 11M9 16V21M23 16V21M7 25Q16 30 25 25"/></svg>
+          <span data-zh="跳跃">Jump</span>
+        </button>
+        <button data-cue="speak" aria-pressed="false">
+          <svg viewBox="0 0 32 32"><path d="M3 14V18M9 9V23M16 4V28M23 11V21M29 14V18"/></svg>
+          <span data-zh="口型">Talk</span>
+        </button>
+      </div>
+      <div class="emotes">
+        <button data-cue="twitch" data-zh="抖耳">Flick</button><button data-cue="double" data-zh="抖两下">Double</button>
+        <button data-cue="alert" data-zh="警觉">Alert</button><button data-cue="listen" data-zh="倾听">Listen</button>
+        <button data-cue="happy" data-zh="开心">Happy</button><button data-cue="embarrassed" data-zh="害羞">Shy</button>
+        <button data-cue="sad" data-zh="难过">Sad</button><button data-cue="headpat" data-zh="摸头">Headpat</button>
+      </div>
+      <p id="notice" role="status"></p>
+    </article>
+  </main>
+  <dialog aria-labelledby="title">
+    <form id="preferences" autocomplete="off">
+      <h2 id="title" data-zh="角色设定">Personality</h2>
+      <p id="guidance"></p>
+      <label for="profile" data-zh="对话风格">Chat style</label>
+      <select id="profile">
+        <option value="yuki">Yuki</option>
+        <option value="neutral" data-zh="中性助手">Neutral</option>
+      </select>
+      <label for="prompt" data-zh="系统提示词">System prompt</label>
+      <textarea id="prompt" maxlength="3000" rows="8" required spellcheck="false"></textarea>
+      <label for="load" data-zh="也可载入本机的 UTF-8 文本文件">Or load a UTF-8 text file</label>
+      <input type="file" accept=".txt,text/plain" id="load">
+      <p id="file-error" role="alert"></p>
+      <label><input type="checkbox" id="voice"><span data-zh="用设备本地语音朗读回复">Read replies with an on-device voice</span></label>
+      <p data-zh="应用后清空本页对话。刷新后恢复文件里的默认设置。">Applying clears the conversation. Reload to restore file defaults.</p>
+      <div class="line">
+        <button type="button" id="cancel" data-zh="取消">Cancel</button>
+        <button id="apply" class="primary" data-zh="应用并清空">Apply &amp; clear</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="setup" aria-labelledby="setup-title">
+    <h2 id="setup-title" data-zh="和 Yuki 聊天">Chat with Yuki</h2>
+    <p id="download" hidden data-zh="网页演示只播放预设台词。要体验对话，请先下载并解压 Yuki。">This web demo plays a scripted scene. For chat, download and extract Yuki first.</p>
+    <p data-zh="先试试模拟对话，无需密钥。请安装 Node.js 24.22.2，在解压后的 Yuki 文件夹打开终端，运行以下命令。">Try a scripted reply first. No key needed. With Node.js 24.22.2 installed, open a terminal in the extracted Yuki folder and run</p>
+    <pre><code>node server.mjs --mock</code></pre>
+    <p data-zh="另开标签页，访问终端显示的网址，发送“你好”。请在新标签页中应用人设。结束时在终端按 Ctrl+C。">Open the printed URL in a new tab and send “Hello”. Apply your personality in that tab. Press Ctrl+C in the terminal to stop.</p>
+    <p data-zh="想让 Yuki 自由回答？请自备本机大语言模型，或准备兼容的 API 地址、模型名称和 API 密钥。按 docs/guide.md 在终端中设置。请勿把密钥粘贴到这里。">For generated replies, bring your own local LLM or a compatible API endpoint, model ID and API key. Follow docs/guide.md to set these in the terminal. Never paste a key here.</p>
+    <button class="primary" id="dismiss" data-zh="返回">Back to Yuki</button>
+  </dialog>
+  <noscript>Enable JavaScript to play Yuki’s motions. 请启用 JavaScript。</noscript>
+</body>
+</html>
