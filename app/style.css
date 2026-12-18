@@ -170,6 +170,7 @@ html[lang=zh-CN] h2 { font-size: 1.4rem }
 body.overlay, body.overlay::before, body.overlay::after { background: transparent }
 .overlay header, .overlay article, .overlay .stage-tools, .overlay .halo { display: none }
 .overlay main, .overlay .sky { width: 100%; max-width: none; height: 100svh; min-height: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr }
+#download a { color: #563674; font-weight: 600; text-underline-offset: 3px; line-height: 2 }
 #setup pre { background: #efe7df; padding: 12px; border-radius: 10px; overflow: auto; user-select: all }
 #load { width: 100%; font-size: .86rem }
 #file-error { color: var(--rose) }

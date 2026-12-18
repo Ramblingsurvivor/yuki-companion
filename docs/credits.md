@@ -1,12 +1,12 @@
 # Credits and boundaries / 制作分工与边界
 
-[English](../README.md) · [中文](../README.zh-CN.md) · [Proposed licensing / 许可草案](../LICENSE.md)
+[English](../README.md) · [中文](../README.zh-CN.md) · [Licenses / 许可](../LICENSE.md)
 
 **Evan Curtis** created Yuki and the original text persona, directed the generative art workflow, supplied the master and prop artwork, chose and refined reactions, tested builds and identified the iris alignment defect. The public Yuki prompt adapts his original characterization. The neutral profile and dialogue are release examples. No private conversations are included.
 
 **AI-assisted production.** Generative image tools helped prepare layered material. ChatGPT and Codex assisted with rigging, programming, animation iteration, test design, editing and documentation. The project demonstrates character direction and interactive software integration. No model training or robotics deployment is claimed.
 
-**Angel’s Sword Studios / Leaflit.** AS Adventurer CutieLab 1.0.0 provided the original studio and simulation. Yuki’s custom draw and motion controls were applied during production. Evan confirmed that CutieLab permits free distribution of Yuki’s renders in this form. The source artwork is still under review. No proprietary studio module, stock character, background, Cubism Core or other SDK is included.
+**Angel’s Sword Studios / Leaflit.** AS Adventurer CutieLab 1.0.0 provided the original studio and simulation. Yuki’s custom draw and motion controls were applied during production. Evan confirmed that CutieLab permits free distribution of Yuki’s renders in this form. No proprietary studio module, stock character, background, Cubism Core or other SDK is included.
 
 **Project N.E.K.O. Team.** The original desktop experiment used the host’s session, memory, character selection and tools. A separate desktop layer handled speech and waveform-based mouth movement. The portable app is independent. The optional avatar uses the stock [PNGTuber format](https://github.com/Project-N-E-K-O/N.E.K.O/blob/0b763dd41cda3a7852e0d21dd0882e1bd2eda823/docs/frontend/pngtuber.md). The [pinned source](https://github.com/Project-N-E-K-O/N.E.K.O/tree/0b763dd41cda3a7852e0d21dd0882e1bd2eda823) carries an [Apache 2.0 license](https://github.com/Project-N-E-K-O/N.E.K.O/blob/0b763dd41cda3a7852e0d21dd0882e1bd2eda823/LICENSE) and [component notices](https://github.com/Project-N-E-K-O/N.E.K.O/blob/0b763dd41cda3a7852e0d21dd0882e1bd2eda823/NOTICE). The host’s code, patch, prompts and assets are excluded. No fork is necessary for this pack.
 
@@ -18,7 +18,7 @@
 
 **AI 辅助制作。** 生成式图像工具参与分层素材制作。ChatGPT 和 Codex 协助绑定、编程、动画迭代、测试设计、剪辑及文档编写。项目展示的是角色创作与交互软件集成，没有训练基础模型或部署到机器人上。
 
-**Angel’s Sword Studios / Leaflit** 的 AS Adventurer CutieLab 1.0.0 提供制作环境与模拟功能。制作时增加了 Yuki 专用的绘制与动作控制。Evan 已确认 CutieLab 允许以这种形式免费分发 Yuki 的渲染成果。原图来源仍在核实中。未包含制作软件、预装角色、第三方背景、Cubism Core 或其他 SDK。
+**Angel’s Sword Studios / Leaflit** 的 AS Adventurer CutieLab 1.0.0 提供制作环境与模拟功能。制作时增加了 Yuki 专用的绘制与动作控制。Evan 已确认 CutieLab 允许以这种形式免费分发 Yuki 的渲染成果。未包含制作软件、预装角色、第三方背景、Cubism Core 或其他 SDK。
 
 **Project N.E.K.O. 团队** 提供了桌面原型所用的会话、记忆、角色切换及工具框架。独立的桌面层负责语音和基于波形的口型估计。便携版可单独运行，可选形象包使用官方 PNGTuber 接口。上文列出了固定版本的源码、许可和组件声明。未包含宿主代码、补丁、提示词或美术素材，无需维护分支。
 

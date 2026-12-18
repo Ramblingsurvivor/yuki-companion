@@ -6,6 +6,7 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Yuki · 雪</title>
+  <meta name="description" content="Meet Yuki, a three-tailed kitsune by Evan Curtis. Borrow a little luck in an interactive, bilingual scene.">
   <link rel="stylesheet" href="app/style.css">
   <script defer src="app/yuki.js"></script>
   <script defer src="app/profiles.js"></script>
@@ -138,7 +139,11 @@
   </dialog>
   <dialog id="setup" aria-labelledby="setup-title">
     <h2 id="setup-title" data-zh="和 Yuki 聊天">Chat with Yuki</h2>
-    <p id="download" hidden data-zh="网页演示只播放预设台词。要体验对话，请先下载并解压 Yuki。">This web demo plays a scripted scene. For chat, download and extract Yuki first.</p>
+    <p id="download" hidden>
+      <span data-zh="网页演示只播放预设台词。要体验对话，请先下载并解压 Yuki。">This web demo plays a scripted scene. For chat, download and extract Yuki first.</span>
+      <br><a href="https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-1.0.0.zip" rel="noreferrer" data-zh="下载 Yuki · ZIP，42 MiB">Download Yuki · ZIP, 42 MiB</a>
+      · <a href="https://github.com/Ramblingsurvivor/yuki-companion/blob/v1.0.0/docs/guide.md" target="_blank" rel="noopener noreferrer" data-zh="接入指南">Setup guide</a>
+    </p>
     <p data-zh="先试试模拟对话，无需密钥。请安装 Node.js 24.22.2，在解压后的 Yuki 文件夹打开终端，运行以下命令。">Try a scripted reply first. No key needed. With Node.js 24.22.2 installed, open a terminal in the extracted Yuki folder and run</p>
     <pre><code>node server.mjs --mock</code></pre>
     <p data-zh="另开标签页，访问终端显示的网址，发送“你好”。请在新标签页中应用人设。结束时在终端按 Ctrl+C。">Open the printed URL in a new tab and send “Hello”. Apply your personality in that tab. Press Ctrl+C in the terminal to stop.</p>
