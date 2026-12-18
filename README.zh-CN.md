@@ -2,9 +2,9 @@
 
 [![Yuki 展开纸扇，掌心托起一小团月光。](docs/yuki.webp)](https://ramblingsurvivor.github.io/yuki-companion/?lang=zh)
 
-# Yuki · Evan Curtis 的三尾狐桌面伙伴
+# Yuki · Evan Curtis 的六尾狐桌面伙伴
 
-**[在浏览器中体验 Yuki](https://ramblingsurvivor.github.io/yuki-companion/?lang=zh)** · [下载 v1.0.0 · ZIP，42 MiB](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-1.0.0.zip) · [下载展示片 · MP4，88 秒](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-Showcase-1.0.0.mp4)
+**[在浏览器中体验 Yuki](https://ramblingsurvivor.github.io/yuki-companion/?lang=zh)** · [下载 v1.0.1 · ZIP，42 MiB](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-1.0.1.zip) · [下载展示片 · MP4，88 秒](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-Showcase-1.0.1.mp4)
 
 点击**播放小剧场 · 26 秒**。Yuki 会送你一缕顺风，借你一捧月光，最后还会抢拍起跳。台词和动作都已预设，默认静音，无需注册或提供 API 密钥。想离线体验，完整解压 ZIP 后，用桌面版 Chromium 内核浏览器打开 `index.html`，再点击右上角的**简体中文**。
 
@@ -12,7 +12,7 @@
 
 > “要多少呀？我一般用尾巴来数。”
 
-Yuki 修行了几千年，早已学会静心倾听。那三条尾巴嘛，还得再练练。我想让这位法力高强的狐仙知道，什么时候该打趣两句，什么时候只要安静地陪着你。她还没开口，你就能看出她在认真听。试试**倾听**，切换先动哪只耳朵，再点一次**倾听**。我负责角色与动作设计、图像素材的准备和筛选，并逐版测试。在 AI 辅助下，我把这些想法做成了分层模型、动作控制器和这个便携版。
+Yuki 修行了几千年，早已学会静心倾听。那六条尾巴嘛，还得再练练。我想让这位法力高强的狐仙知道，什么时候该打趣两句，什么时候只要安静地陪着你。她还没开口，你就能看出她在认真听。试试**倾听**，切换先动哪只耳朵，再点一次**倾听**。我负责角色与动作设计、图像素材的准备和筛选，并逐版测试。在 AI 辅助下，我把这些想法做成了分层模型、动作控制器和这个便携版。
 
 ![中文播放器实录，画面中同时显示了纸扇、光球和小剧场台词。](docs/stage-zh.webp)
 
@@ -34,7 +34,7 @@ Yuki 修行了几千年，早已学会静心倾听。那三条尾巴嘛，还得
 
 原始模型使用 CutieLab 1.0.0 及定制的耳朵、眼睛、嘴形和道具控制。便携版播放由该模型渲染的 720 × 900、30 帧/秒动画。包内没有 Live2D/Cubism 模型、可编辑绑定、制作软件或 N.E.K.O. 补丁。说话时播放循环口型，不会逐音素同步。[控制方法、限制与复现步骤](docs/guide.md) · [分工及来源](docs/credits.md)
 
-[Yuki-1.0.0.zip](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-1.0.0.zip) 内含播放器、桌面形象包、代码、指南和测试文件。另可下载 [88 秒展示片](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-Showcase-1.0.0.mp4)，欣赏原创器乐曲《借一捧月光》（A Borrowed Moon），并切换英文或简体中文字幕。[发布页](https://github.com/Ramblingsurvivor/yuki-companion/releases/tag/v1.0.0)还提供独立的 SRT 字幕文件和 SHA-256 校验值。
+[Yuki-1.0.1.zip](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-1.0.1.zip) 内含播放器、桌面形象包、代码、指南和测试文件。另可下载 [88 秒展示片](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-Showcase-1.0.1.mp4)，欣赏原创器乐曲《借一捧月光》（A Borrowed Moon），并切换英文或简体中文字幕。[发布页](https://github.com/Ramblingsurvivor/yuki-companion/releases/tag/v1.0.1)还提供独立的 SRT 字幕文件和 SHA-256 校验值。
 
 **已测环境。** Ubuntu 25.10 x86-64，Brave 1.100.58 无头模式（Chromium 158.0.8127.42）。播放器需启用 JavaScript，浏览器需支持带透明通道的 VP9 WebM。可选的对话服务与测试使用 Node.js 24.22.2，仅依赖内置模块。另在隔离环境中测试了 [N.E.K.O. 0.9.1 的 0b763dd 版本](https://github.com/Project-N-E-K-O/N.E.K.O/tree/0b763dd41cda3a7852e0d21dd0882e1bd2eda823) 相关组件。尚未实测 Windows、macOS、手机、完整宿主安装、实际语音播放或真实模型推理。
 

@@ -4,7 +4,7 @@
 
 # Yuki · An interactive kitsune by Evan Curtis
 
-**[Try Yuki in your browser](https://ramblingsurvivor.github.io/yuki-companion/)** · [Download v1.0.0 · ZIP, 42 MiB](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-1.0.0.zip) · [Download the trailer · MP4, 88s](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-Showcase-1.0.0.mp4)
+**[Try Yuki in your browser](https://ramblingsurvivor.github.io/yuki-companion/)** · [Download v1.0.1 · ZIP, 42 MiB](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-1.0.1.zip) · [Download the trailer · MP4, 88s](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-Showcase-1.0.1.mp4)
 
 Choose **Play scene · 26s**. Yuki lends you a breeze, a little moonlight and a slightly premature jump. The scene is scripted and silent by default. No account or API key required. To play offline, extract the ZIP and open `index.html` in a desktop Chromium browser.
 
@@ -12,7 +12,7 @@ The portable player switches among **33 rendered motions and four hand poses**. 
 
 > “How much? I count in tails.”
 
-Yuki has spent thousands of years learning to listen. Her three tails are still working on it. I designed her as a powerful fox spirit who knows when a little teasing will help and when to sit quietly beside you. I wanted her to look as though she was listening even before she answered. Try **Listen**, change **Lead ear**, then try it again. I directed the artwork and motion, prepared the visual inputs and tested each iteration. AI-assisted programming helped turn those decisions into a layered rig, a motion controller and this portable edition.
+Yuki has spent thousands of years learning to listen. Her six tails are still working on it. I designed her as a powerful fox spirit who knows when a little teasing will help and when to sit quietly beside you. I wanted her to look as though she was listening even before she answered. Try **Listen**, change **Lead ear**, then try it again. I directed the artwork and motion, prepared the visual inputs and tested each iteration. AI-assisted programming helped turn those decisions into a layered rig, a motion controller and this portable edition.
 
 ![The running player, with the fan, orb and scripted conversation visible together.](docs/stage-en.webp)
 
@@ -34,7 +34,7 @@ Yuki has spent thousands of years learning to listen. Her three tails are still 
 
 The original rig uses CutieLab 1.0.0 with custom ear, eye, mouth and prop controls. This release plays its rendered motions at 720 × 900, 30 fps. It contains no Live2D/Cubism model, editable rig, studio runtime or N.E.K.O. patch. The mouth loop illustrates speech without phoneme matching. [Controls, limits and reproducible checks](docs/guide.md) · [Credits and sources](docs/credits.md)
 
-[Yuki-1.0.0.zip](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-1.0.0.zip) contains the player, desktop avatar, code, guides and tests. [The 88-second film](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.0/Yuki-Showcase-1.0.0.mp4) features the original instrumental score *A Borrowed Moon* and selectable English and Simplified Chinese subtitles. The [release page](https://github.com/Ramblingsurvivor/yuki-companion/releases/tag/v1.0.0) includes separate SRT files and SHA-256 checksums.
+[Yuki-1.0.1.zip](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-1.0.1.zip) contains the player, desktop avatar, code, guides and tests. [The 88-second film](https://github.com/Ramblingsurvivor/yuki-companion/releases/download/v1.0.1/Yuki-Showcase-1.0.1.mp4) features the original instrumental score *A Borrowed Moon* and selectable English and Simplified Chinese subtitles. The [release page](https://github.com/Ramblingsurvivor/yuki-companion/releases/tag/v1.0.1) includes separate SRT files and SHA-256 checksums.
 
 **Tested on Linux.** Ubuntu 25.10 x86-64, headless Brave 1.100.58 (Chromium 158.0.8127.42). Optional bridge and tests use Node.js 24.22.2 with built-ins only. The standalone page needs JavaScript and transparent VP9 WebM playback. Host tests used [N.E.K.O. 0.9.1 at 0b763dd](https://github.com/Project-N-E-K-O/N.E.K.O/tree/0b763dd41cda3a7852e0d21dd0882e1bd2eda823) components in isolation. Windows, macOS, phones, full host setup, physical speech playback and live inference remain unverified.
 
